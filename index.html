@@ -1,0 +1,122 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Đọc hiểu tiếng Trung · 11–24</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#193c39;font:16px/1.55 system-ui,sans-serif}main{width:min(950px,94%);margin:24px auto 64px}header,.row,footer,nav,button{display:flex;align-items:center;gap:10px}header,.row,footer{justify-content:space-between}header{background:#123f3e;color:white;padding:24px 30px;border-radius:22px;position:relative;overflow:hidden}svg{position:absolute;height:100%;right:0;bottom:0}header div,header button{position:relative}h1{font-size:clamp(22px,4vw,34px);margin:3px 0;letter-spacing:-.6px}small{font-weight:700;letter-spacing:1.5px;font-size:12px}header small{color:#f5d795}button,summary{cursor:pointer;font:inherit;font-weight:600;color:inherit}button{border:1px solid #cedbd4;border-radius:12px;background:white;padding:10px 15px;justify-content:center}@media(hover:hover){button:hover:enabled{border-color:#168379;background:#edf8f3;color:#154c45}}button:focus-visible,summary:focus-visible{outline:3px solid #d98c2e}button:disabled{cursor:default}header button{color:#123f3e;background:#fff9e8;white-space:nowrap}#status{margin:16px 0 10px;font-size:14px}progress{accent-color:#18786d;width:35%}nav{display:grid;grid-template-columns:repeat(14,1fr);gap:6px}nav button{padding:9px 0;border-radius:10px}.picked{background:#d7ebe6;border-color:#91c8bc}.primary,nav .active{background:#146b61;color:white;border-color:#146b61}article,#score{background:white;border:1px solid #dfe4dc;border-radius:20px;margin-top:16px;padding:clamp(16px,3vw,30px)}#score{background:#fff2cb}h2{margin:0;font-size:21px}.tag,summary{color:#156c60;font-size:14px}details{margin:12px 0}details[open],.passage{padding:15px;background:#f6f7f2;border-radius:12px}.passage{border-left:4px solid #deb567;margin:16px 0}.han{font:21px/1.65 "PingFang SC","Microsoft YaHei",sans-serif;display:block}.py{display:none;font:15px/1.6 system-ui;color:#436962}.show .py{display:block}.prompt{margin:18px 0}.prompt .han{font-weight:600;font-size:24px}.choices{display:grid;gap:9px}.short{grid-template-columns:repeat(3,1fr)}.choices button{justify-content:flex-start;text-align:left;padding:11px 15px}.letter{border-radius:9px;background:#eff3ef;min-width:32px;text-align:center;padding:4px;color:#385955}.chosen{border-color:#167869;box-shadow:inset 0 0 0 1px #167869;background:#edf8f5}.chosen .letter{background:#146b61;color:white}.right{background:#dff5e8;border-color:#62a87c;color:#125331}.wrong{background:#ffebe5;border-color:#db8872;color:#922e19}.active{outline:2px solid #164844;outline-offset:1px}mark{background:#fff0c3;color:#77460d;border-radius:6px;padding:0 6px}footer{margin-top:16px;flex-wrap:wrap}footer button:disabled{opacity:.45}#feedback{padding:16px;border-radius:12px;margin-top:16px}#feedback p{margin:6px 0}dialog{border:none;border-radius:20px;max-width:min(400px,90%);padding:26px;color:inherit}dialog::backdrop{background:#123f3e88}
+@media(max-width:680px){nav{grid-template-columns:repeat(7,1fr)}header{padding:18px 14px}header small{font-size:10px;letter-spacing:1px}button{padding:10px;font-size:14px}.short{grid-template-columns:repeat(2,1fr)}.choices button{padding:10px;gap:7px}.han{font-size:19px}.prompt .han{font-size:21px}h2{font-size:18px}svg{opacity:.45}.row{flex-wrap:wrap}}
+button,summary{touch-action:manipulation;min-height:46px}summary{padding:11px 0}#jump,.skip{display:none}
+.choices button>span:nth-child(2){min-width:0;overflow-wrap:anywhere}
+#feedback{margin-bottom:12px}
+@media(max-width:760px),(max-height:520px){
+html{scroll-padding:76px 0 96px;-webkit-text-size-adjust:100%}
+body{padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+main{width:100%;margin:0 auto;padding:0 10px calc(96px + env(safe-area-inset-bottom))}
+header{margin:0 -10px;position:sticky;top:0;z-index:2;border-radius:0;padding:calc(8px + env(safe-area-inset-top)) 14px 8px}
+h1{font-size:18px;margin:0}header small{display:none}header svg{opacity:.26}
+#status{margin:10px 2px;flex-wrap:nowrap;gap:8px}progress{flex:1;min-width:18px;width:20%}
+#jump{display:flex;color:#125b51;font-size:14px;min-width:100px}
+nav{grid-template-columns:repeat(auto-fit,minmax(46px,1fr));gap:8px;padding:5px 2px 12px}nav:not(.open){display:none}
+article,#score{margin-top:4px;padding:14px;border-radius:16px}
+article>.row{margin-bottom:4px}article h2{font-size:17px}
+details{margin:0}details[open],.passage{padding:10px}
+.prompt{margin:6px 0 14px}.prompt .han{font-size:21px;line-height:1.55}
+.choices{grid-template-columns:1fr}.short{grid-template-columns:repeat(2,minmax(0,1fr))}
+.choices button{min-height:56px;padding:10px;gap:8px;font-size:16px}
+.han{font-size:20px;line-height:1.55}.py{font-size:16px;overflow-wrap:anywhere}
+footer{position:fixed;bottom:0;left:0;right:0;z-index:3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:10px max(10px,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));gap:7px;background:white;box-shadow:0 -2px 12px #173f3914}
+footer button{font-size:15px;min-height:48px;padding:8px 2px}
+.skip{display:flex;width:100%;margin:6px 0;color:#156c60}dialog{padding:18px}
+}
+@media(max-width:365px){.short{grid-template-columns:1fr}#status{font-size:13px}footer button{font-size:14px}}
+@media(max-height:460px){header{position:relative}}
+</style>
+<main><header><svg viewBox="0 0 400 150" aria-hidden="true"><circle cx="224" cy="57" r="35" fill="#f1c079"/><path fill="#397d71" d="M0 150Q80 125 138 65T243 90Q305 36 400 6V150"/><path fill="#225c56" d="M0 150Q72 68 137 101T254 93T400 44V150"/><path fill="#164b47" d="M60 150Q155 99 216 125T400 76V150"/><path stroke="#fff4d5" fill="none" stroke-width="2" d="M130 29q8 0 11 6q3-6 11-6m-45 13q6 0 9 5q3-5 9-5"/></svg><div><small>TIẾNG TRUNG　/　阅读</small><h1>Luyện đọc hiểu</h1></div><button id="toggle" aria-pressed="false">Hiện pinyin</button></header>
+<div id="score" hidden></div><div class="row" id="status"><b aria-live="polite" id="count"></b><progress aria-label="Tiến độ" max="14" value="0"></progress><button id="jump" aria-expanded="false" aria-controls="numbers"></button></div><nav id="numbers" aria-label="Chọn câu"></nav><article></article><footer></footer>
+<dialog><h2></h2><p></p><div class="row"><button onclick="modal.close()">Quay lại</button><button class="primary" id="yes"></button></div></dialog></main>
+<script>const bank=[
+['我还在选宾馆呢，你先休息吧。|Wǒ hái zài xuǎn bīnguǎn ne, nǐ xiān xiūxi ba.',
+'您好，不好意思，让您久等了。|Nín hǎo, bù hǎoyìsi, ràng nín jiǔděng le.',
+'别着急，过几个月，你就什么都会了。|Bié zháojí, guò jǐ ge yuè, nǐ jiù shénme dōu huì le.',
+'我也特别喜欢这里，下次假期我还要来。|Wǒ yě tèbié xǐhuan zhèlǐ, xià cì jiàqī wǒ hái yào lái.',
+'当然。我们先坐公交车，然后换地铁。|Dāngrán. Wǒmen xiān zuò gōngjiāochē, ránhòu huàn dìtiě.',
+'我没带出来，一直在宾馆的房间里。|Wǒ méi dài chūlai, yìzhí zài bīnguǎn de fángjiān lǐ.'],
+['别的|bié de','一样|yíyàng','一直|yìzhí','一定|yídìng','鞋|xié','特别|tèbié']]
+const hotel=[
+'我们一家人一起旅游的时候，最大的问题就是选宾馆。|Wǒmen yì jiā rén yìqǐ lǚyóu de shíhou, zuì dà de wèntí jiù shì xuǎn bīnguǎn.',
+'我觉得住的宾馆一定要去哪儿都方便。|Wǒ juéde zhù de bīnguǎn yídìng yào qù nǎr dōu fāngbiàn.',
+'我妻子希望房间和床都大一些，休息的时候舒服点儿。|Wǒ qīzi xīwàng fángjiān hé chuáng dōu dà yìxiē, xiūxi de shíhou shūfu diǎnr.',
+'儿子和女儿说：“最重要的是宾馆的早饭要好吃。”|Érzi hé nǚ’ér shuō: “Zuì zhòngyào de shì bīnguǎn de zǎofàn yào hǎochī.”',
+'怎么才能选到大家都满意的宾馆呢？|Zěnme cái néng xuǎn dào dàjiā dōu mǎnyì de bīnguǎn ne?']
+const examples=[
+['你知道怎么去国家图书馆吗？|Nǐ zhīdào zěnme qù Guójiā Túshūguǎn ma?', 'E · '+bank[0][4]],
+['中间那双（鞋）是谁的？|Zhōngjiān nà shuāng (xié) shì shéi de?', 'E · 鞋|xié'],
+['您是来参加今天会议的吗？您来早了一点儿，现在才八点半，您先进来坐吧。|Nín shì lái cānjiā jīntiān huìyì de ma? Nín lái zǎo le yìdiǎnr, xiànzài cái bā diǎn bàn, nín xiān jìnlai zuò ba.', '会议最可能几点开始？|Huìyì zuì kěnéng jǐ diǎn kāishǐ?', 'A　8:00　 B　8:30　 C　9:00 ✓']]
+const qs=[
+['你的相机在哪儿？|Nǐ de xiàngjī zài nǎr?', 'F','Người hỏi muốn biết máy ảnh ở đâu. Người trả lời nói mình không mang theo và máy vẫn ở trong phòng khách sạn.'],
+['你为什么还不睡觉？|Nǐ wèishénme hái bú shuìjiào?', 'A','Vì sao vẫn chưa ngủ? Cụm “还在选宾馆” cho biết người ấy vẫn đang chọn khách sạn nên bảo bạn nghỉ trước.'],
+['欢迎您来北京，我是您的司机小王。|Huānyíng nín lái Běijīng, wǒ shì nín de sījī Xiǎo Wáng.', 'B','Tài xế Tiểu Vương chào đón khách ở Bắc Kinh. Lời chào lịch sự kèm lời xin lỗi vì để tài xế đợi lâu rất phù hợp khi vừa gặp mặt.'],
+['这里真是太好玩儿了。|Zhèlǐ zhēn shì tài hǎowánr le.', 'D','Người nói khen nơi này rất vui. Từ “也” thể hiện sự đồng tình, và người đáp còn muốn quay lại vào kỳ nghỉ sau.'],
+['除了“谢谢”以外，别的我一点儿都不会说。|Chúle “xièxie” yǐwài, bié de wǒ yìdiǎnr dōu bú huì shuō.', 'C','Người học chỉ biết nói “cảm ơn”. Câu “别着急” khuyên họ đừng sốt ruột vì vài tháng nữa họ sẽ biết nói được nhiều điều.'],
+['小丽想去草原看月亮、吃羊肉，但是~没有时间去。|Xiǎo Lì xiǎng qù cǎoyuán kàn yuèliang, chī yángròu, dànshì ~ méiyǒu shíjiān qù.', 'C','“一直” diễn tả tình trạng kéo dài. Tiểu Lệ muốn đi thảo nguyên nhưng từ trước đến giờ vẫn chưa có thời gian đi.'],
+['我和姐姐都喜欢大海，但是妹妹跟我们不~，她喜欢草原。|Wǒ hé jiějie dōu xǐhuan dàhǎi, dànshì mèimei gēn wǒmen bù ~, tā xǐhuan cǎoyuán.', 'B','Mẫu “跟……不一样” nghĩa là khác với ai đó. Hai chị thích biển, còn em gái lại thích thảo nguyên.'],
+['我今天不舒服，不想吃这个，还有~吗？|Wǒ jīntiān bù shūfu, bù xiǎng chī zhège, hái yǒu ~ ma?', 'A','“别的” thay cho “món khác”. Người nói không khỏe, không muốn ăn món này nên hỏi còn món nào khác không.'],
+[['A：你要一个人开车去旅游吗？|Nǐ yào yí ge rén kāichē qù lǚyóu ma?', 'B：对，我一个人去，这次~没问题。|Duì, wǒ yí ge rén qù, zhè cì ~ méi wèntí.'], 'D','“一定” thể hiện sự chắc chắn. Người đáp khẳng định lần này tự lái xe đi du lịch một mình chắc chắn sẽ ổn.'],
+[['A：昨天住的那家宾馆很~，服务也很好，你觉得呢？|Zuótiān zhù de nà jiā bīnguǎn hěn ~, fúwù yě hěn hǎo, nǐ juéde ne?', 'B：我也觉得不错，房间又大又舒服。|Wǒ yě juéde búcuò, fángjiān yòu dà yòu shūfu.'], 'F','Sau “很” cần một tính từ miêu tả khách sạn. “特别” ở đây nghĩa là đặc biệt. Người kia cũng khen phòng vừa rộng vừa thoải mái.'],
+['关于小王，可以知道什么？|Guānyú Xiǎo Wáng, kěyǐ zhīdào shénme?', 'C','Máy bay bị trễ nên Tiểu Vương phải đợi sáu tiếng ở sân bay. “才起飞” cho biết sau khoảng thời gian đó máy bay mới cất cánh.', ['要回中国|Yào huí Zhōngguó','坐了六小时飞机|Zuò le liù xiǎoshí fēijī','在机场等了六小时|Zài jīchǎng děng le liù xiǎoshí'],['小王要去国外旅游，但是飞机晚点了，他在机场等了六个小时，飞机才起飞。|Xiǎo Wáng yào qù guówài lǚyóu, dànshì fēijī wǎndiǎn le, tā zài jīchǎng děng le liù ge xiǎoshí, fēijī cái qǐfēi.']],
+['他们假期：|Tāmen jiàqī…', 'A','Cấu trúc “除了……以外，还……” bổ sung địa điểm. Ngoài Bắc Kinh, họ còn đến Thượng Hải và Tây An.', ['去了上海|Qù le Shànghǎi','只去了北京|Zhǐ qù le Běijīng','哪儿都没去|Nǎr dōu méi qù'],['这个假期我们去中国旅游了，除了北京以外，还去了上海和西安。|Zhège jiàqī wǒmen qù Zhōngguó lǚyóu le, chúle Běijīng yǐwài, hái qù le Shànghǎi hé Xī’ān.']],
+['谁希望选一个房间大的宾馆？|Shéi xīwàng xuǎn yí ge fángjiān dà de bīnguǎn?', 'A','Chủ ngữ của “希望” là “我妻子” (vợ tôi). Cô ấy muốn cả phòng và giường đều rộng hơn để nghỉ ngơi thoải mái.', ['妻子|qīzi','女儿|nǚ’ér','儿子|érzi'],hotel],
+['儿子和女儿觉得宾馆最重要的是什么？|Érzi hé nǚ’ér juéde bīnguǎn zuì zhòngyào de shì shénme?', 'C','Hai con nói điều quan trọng nhất là “早饭要好吃” (bữa sáng phải ngon). Phòng và giường rộng là mong muốn của người mẹ.', ['舒服的床|Shūfu de chuáng','大的房间|Dà de fángjiān','好吃的早饭|Hǎochī de zǎofàn'],hotel]]
+
+const $=s=>document.querySelector(s),modal=$('dialog'),letters='ABCDEF'
+let i=0,answers=[],done=false
+const part=()=>Math.floor(i/5), correct=n=>answers[n]===qs[n][1],total=()=>answers.filter(Boolean).length
+function line(str,fill=''){
+let [h,p]=str.split('|'),[a,b]=fill.split('|')
+return `<span class="han" lang="zh-Hans">${h.replace('~',`<mark>${a||'　　'}</mark>`)}</span>${p?`<span class="py">${p.replace('~',b||'____')}</span>`:''}`
+}
+function menu(open){
+$('nav').classList.toggle('open',open)
+$('#jump').setAttribute('aria-expanded',open)
+$('#jump').textContent='Câu '+(i+11)+(open?' ▴':' ▾')
+}
+$('#jump').onclick=()=>menu(!$('nav').classList.contains('open'))
+const storageKey='reading-11-24-v2:'+location.pathname
+function save(){try{localStorage.setItem(storageKey,JSON.stringify({i,answers,done,py:document.body.classList.contains('show')}))}catch{}}
+function go(n){i=n;menu(false);render();window.scrollTo(0,0)}
+function choose(j){if(done)return;answers[i]=letters[j];render();$('.chosen').focus({preventScroll:true})}
+function render(){
+save();let k=part(),[prompt,key,why,opts=bank[k],reading]=qs[i],sel=answers[i],ok=correct(i),score=qs.filter((q,n)=>correct(n)).length
+let example=$('details')?.open && $('details').dataset.k==k
+$('#count').textContent=done?`Đúng ${score}/14 câu`:`Đã làm ${total()}/14 câu`
+$('progress').value=done?score:total()
+$('#score').hidden=!done
+$('#score').innerHTML=`<h2>Kết quả · ${score}/14 (${Math.round(score/14*100)}%)</h2>${score===14?'Chính xác tất cả!':`Chọn câu có dấu × để xem lại. Bạn đã bỏ trống ${14-total()} câu.`}`
+$('nav').innerHTML=qs.map((q,n)=>`<button aria-label="Câu ${11+n} ${done?correct(n)?'đúng':'sai':answers[n]?'đã làm':'chưa làm'}" class="${done?correct(n)?'right':'wrong':answers[n]?'picked':''} ${i===n?'active':''}" onclick="go(${n})">${n+11}${done?correct(n)?'✓':'×':''}</button>`).join('')
+let opt=l=>opts[letters.indexOf(l)]
+$('article').innerHTML=`<div class="row"><h2>Phần ${k+1} · ${['Ghép câu','Điền từ','Đọc và chọn đáp án'][k]}</h2><b class="tag">Câu ${i+11}</b></div>
+<div>${['Chọn lời đáp phù hợp.','Chọn từ thích hợp để điền vào chỗ trống.','Đọc đoạn văn rồi chọn một đáp án.'][k]}</div>
+<details data-k="${k}" ${example?'open':''}><summary>Xem ví dụ</summary>${examples[k].map(x=>line(x)).join('')}</details>
+${reading?`${i>=12?'<button class="skip" onclick="document.querySelector(&quot;.prompt&quot;).scrollIntoView()">Đến câu hỏi ↓</button>':''}<div class="passage">${i>=12?'<small>ĐOẠN VĂN CHO CÂU 23–24</small>':''}${reading.map(x=>line(x)).join('')}</div>`:''}
+<div class="prompt">${[prompt].flat().map(x=>line(x,k===1&&sel?opt(sel):'')).join('')}</div>
+<div class="choices ${k===1?'short':''}">${opts.map((x,j)=>{
+let l=letters[j],chosen=sel===l
+return `<button ${done?'disabled':''} aria-pressed="${chosen}" class="${chosen?'chosen':''} ${done?l===key?'right':chosen?'wrong':'':''}" onclick="choose(${j})"><span class="letter">${l}</span><span>${line(x)}</span>${done&&l===key?' ✓':done&&chosen?' ×':''}</button>`}).join('')}</div>
+${done?`<div id="feedback" class="${ok?'right':'wrong'}"><strong>${ok?'✓ Chính xác':sel?'× Chưa đúng':'Chưa trả lời'}</strong><p>Bạn chọn <b>${sel||'—'}</b> · Đáp án đúng <b>${key}</b></p>${k===1?[prompt].flat().map(x=>line(x,opt(key))).join(''):line(opt(key))}<p>${why}</p></div>`:''}`
+if(done)$('.choices').before($('#feedback'))
+$('footer').innerHTML=`<button ${i===0?'disabled':''} onclick="go(${i-1})">← Trước</button><button class="${i===13?'primary':''}" onclick="ask()">${done?'Làm lại':'Nộp bài'}</button>${i<13?`<button class="primary" onclick="go(${i+1})">Tiếp →</button>`:`<button onclick="go(0)">Câu 11 ↑</button>`}`
+}
+function ask(){
+$('dialog h2').textContent=done?'Làm lại bài?':'Nộp bài?'
+$('dialog p').textContent=done?'Các lựa chọn và kết quả hiện tại sẽ bị xóa.':total()===14?'Bạn đã làm đủ 14 câu. Nộp bài để xem điểm và giải thích.':`Bạn còn ${14-total()} câu chưa làm. Câu bỏ trống sẽ không được tính điểm.`
+$('#yes').textContent=done?'Làm lại':'Nộp bài'
+modal.showModal()
+}
+$('#yes').onclick=()=>{modal.close();if(done)answers=[];done=!done;go(0)}
+$('#toggle').onclick=function(){let on=document.body.classList.toggle('show');this.textContent=on?'Ẩn pinyin':'Hiện pinyin';this.setAttribute('aria-pressed',on);save()}
+try{
+ const prev=JSON.parse(localStorage.getItem(storageKey))
+ if(prev && Number.isInteger(prev.i)&&qs[prev.i]&&Array.isArray(prev.answers)&&prev.answers.length<=14&&prev.answers.every((v,n)=>v===null|| (typeof v==='string'&&v.length===1&&(n<10?letters:'ABC').includes(v)))){
+ i=prev.i;answers=prev.answers;done=prev.done===true
+ if(prev.py)$('#toggle').click()
+ }
+}catch{}
+menu(false);render()
+</script></html>
